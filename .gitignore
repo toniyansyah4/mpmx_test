@@ -11,4 +11,10 @@ Homestead.yaml
 npm-debug.log
 yarn-error.log
 /.idea
-config.bat
+
+.env
+/.vscode
+.env.*
+!.env.example
+!.env.*.example
+.secrets/
